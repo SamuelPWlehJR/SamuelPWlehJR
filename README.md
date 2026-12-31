@@ -1,15 +1,15 @@
 Samuel P. Wleh Jr
 
 <p align="center">
-  <img src="./head.png" alt="Samuel P. Wleh Jr banner" />
+  <img src="./samuel.png" alt="Samuel P. Wleh Jr banner" />
 </p>
 
 <p align="center">
-  <strong> Entry-Level Database Developer | Aspiring Backend Developer </strong>
+  <strong> Database Management System | Aspiring Backend Developer </strong>
 </p>
 
 <p align="center">
-  Nicosia, Northen Cyprus •
+ Monrovia, Liberia•
   <a href="https://www.linkedin.com/in/samuel-p-wleh-jr-20044730a">LinkedIn</a> •
   <a href="mailto:samuelpwlehjr13@gmail.com">Email</a>
 </p>
